@@ -3,6 +3,11 @@
 # Rscript -e "litedown::fuse('_footer.Rmd', '.md')" && Rscript -e "litedown::fuse_site()"
 
 site:
+  manual:
+    Model fitting: [balnet, predict.balnet]
+    Cross-validation and tuning: [cv.balnet, predict.cv.balnet]
+    Extract balancing weights: [balweights]
+    Model methods: [coef.balnet, coef.cv.balnet, plot.balnet, plot.cv.balnet, print.balnet, print.balweights.contrast, print.coef.balnet.contrast, print.cv.balnet, summary.balnet, summary.balweights.contrast, summary.coef.balnet.contrast, summary.cv.balnet]
 
 output:
   html:
