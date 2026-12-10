@@ -1,5 +1,5 @@
 ---
-title: "`{r} litedown:::detect_pkg()`: `{r} packageDescription(litedown:::detect_pkg(), fields = 'Title')`"
+title: "Elastic-net Regularized Logistic Balancing Weights"
 ---
 
 ```{r, echo = FALSE, results = 'asis'}
