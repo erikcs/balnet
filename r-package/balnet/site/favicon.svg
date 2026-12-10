@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 231" width="200" height="231">
+  <polygon points="100,8 192,61.5 192,169.5 100,223 8,169.5 8,61.5" fill="#ffffff" stroke="#3b5ba5" stroke-width="16" stroke-linejoin="round"/>
+
+  <!-- +/- lambda bounds -->
+  <g stroke="#A6A6A6" stroke-width="6">
+    <line x1="24" y1="92" x2="176" y2="92"/>
+    <line x1="24" y1="140" x2="176" y2="140"/>
+  </g>
+  <!-- zero line -->
+  <line x1="24" y1="116" x2="176" y2="116" stroke="#000000" stroke-width="6"/>
+
+  <!-- connectors -->
+  <g stroke="#9E9E9E" stroke-width="6">
+    <line x1="62" y1="56" x2="62" y2="92"/>
+    <line x1="100" y1="176" x2="100" y2="140"/>
+    <line x1="138" y1="56" x2="138" y2="92"/>
+  </g>
+
+  <!-- unweighted (black) and weighted (dodgerblue3) imbalance -->
+  <g fill="#000000">
+    <circle cx="62" cy="56" r="14"/>
+    <circle cx="100" cy="176" r="14"/>
+    <circle cx="138" cy="56" r="14"/>
+  </g>
+  <g fill="#1874CD">
+    <circle cx="62" cy="92" r="15"/>
+    <circle cx="100" cy="140" r="15"/>
+    <circle cx="138" cy="92" r="15"/>
+  </g>
+</svg>

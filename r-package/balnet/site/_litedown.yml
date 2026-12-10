@@ -14,5 +14,6 @@ output:
     meta:
       include_before: "[Home](/index.html) [Get Started](/balnet.html) [Reference](/reference.html) [Changelog](/changelog.html)"
       include_after: "_footer.md"
+      header_includes: '<link rel="icon" type="image/svg" href="favicon.svg">'
     options:
       number_sections: false

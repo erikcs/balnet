@@ -1,5 +1,7 @@
 ## balnet
 
+<a href='https://erikcs.github.io/balnet/'><img src='https://raw.githubusercontent.com/erikcs/balnet/master/r-package/balnet/site/logo.png' align="right" height="120" /></a>
+
 [![CRANstatus](https://www.r-pkg.org/badges/version/balnet)](https://cran.r-project.org/package=balnet)
 
 A package for pathwise estimation of regularized logistic propensity score models using covariate balancing loss functions rather than maximum likelihood. Regularization paths are fit via the [adelie](https://jamesyang007.github.io/adelie/) elastic-net solver with a *glmnet*-like interface, yielding balancing weights that target covariate balance for the ATE and ATT.
