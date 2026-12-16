@@ -23,6 +23,8 @@ export(balweights)
 export(cv.balnet)
 import(Matrix)
 import(Rcpp)
-importFrom(stats,coef)
-importFrom(stats,predict)
+importFrom(stats,
+  coef,
+  predict
+)
 useDynLib(balnet, .registration = TRUE)
