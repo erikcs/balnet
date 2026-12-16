@@ -17,7 +17,6 @@ Description: Provides pathwise estimation of regularized logistic propensity
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
 LinkingTo:
     Rcpp,
     RcppEigen
@@ -33,3 +32,4 @@ Suggests:
 URL: https://github.com/erikcs/balnet
 BugReports: https://github.com/erikcs/balnet/issues
 VignetteBuilder: knitr
+Config/roxygen2/version: 8.1.1
