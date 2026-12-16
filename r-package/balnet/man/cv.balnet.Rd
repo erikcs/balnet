@@ -7,7 +7,7 @@
 cv.balnet(
   X,
   W,
-  type.measure = c("balance.loss", "imbalance.mean", "imbalance.inf"),
+  type.measure = c("balance.loss", "imbalance.mean", "imbalance.max"),
   nfolds = 10,
   foldid = NULL,
   ...
@@ -20,8 +20,8 @@ cv.balnet(
 
 \item{type.measure}{The loss to minimize for cross-validation.
 Default is balance loss (e.g., Tan (2020)).
-For "imbalance.mean", the criterion is mean covariate imbalance,
-and for "imbalance.inf", the criterion is max covariate imbalance.}
+For "imbalance.mean", the criterion is mean absolute standardized covariate imbalance,
+and for "imbalance.max", it is the maximum of these imbalances.}
 
 \item{nfolds}{The number of folds used for cross-validation, default is 10.}
 

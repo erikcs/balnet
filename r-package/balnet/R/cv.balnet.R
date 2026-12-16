@@ -4,8 +4,8 @@
 #' @param W Treatment vector (0: control, 1: treated).
 #' @param type.measure The loss to minimize for cross-validation.
 #'  Default is balance loss (e.g., Tan (2020)).
-#'  For "imbalance.mean", the criterion is mean covariate imbalance,
-#'  and for "imbalance.max", the criterion is max covariate imbalance.
+#'  For "imbalance.mean", the criterion is mean absolute standardized covariate imbalance,
+#'  and for "imbalance.max", it is the maximum of these imbalances.
 #' @param nfolds The number of folds used for cross-validation, default is 10.
 #' @param foldid An optional `n`-vector specifying which fold 1 to `nfold` a sample belongs to.
 #' If NULL, this defaults to `sample(rep(seq(nfolds), length.out = nrow(X)))`.
