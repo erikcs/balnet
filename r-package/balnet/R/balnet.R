@@ -143,6 +143,9 @@ balnet <- function(
   if (anyDuplicated(colnames)) {
     stop("Duplicate colnames detected in X.") # ensure colnames are valid as they are used later
   }
+  if (!is.null(groups) && !is.null(penalty.factor)) {
+    stop("Specifying both groups and penalty.factor is currently not supported.")
+  }
   validate_groups(groups, ncol(X), colnames)
 
   stan <- standardize(
