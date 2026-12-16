@@ -122,6 +122,9 @@ balnet <- function(
   if (!is.numeric(W) || length(W) != nrow(X) || anyNA(W) || any(W != 0 & W != 1)) {
     stop("W should be {0, 1} with length = nrow(X), with no missing values.")
   }
+  if (length(unique(W)) < 2) {
+    stop("W should contain at least one 0 and one 1.")
+  }
   if (!is.null(sample.weights) && (!is.numeric(sample.weights) || length(sample.weights) != nrow(X) || anyNA(sample.weights))) {
     stop("Invalid sample weights.")
   } else if (is.null(sample.weights)) {
