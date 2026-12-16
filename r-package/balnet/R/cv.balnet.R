@@ -5,7 +5,7 @@
 #' @param type.measure The loss to minimize for cross-validation.
 #'  Default is balance loss (e.g., Tan (2020)).
 #'  For "imbalance.mean", the criterion is mean covariate imbalance,
-#'  and for "imbalance.inf", the criterion is max covariate imbalance.
+#'  and for "imbalance.max", the criterion is max covariate imbalance.
 #' @param nfolds The number of folds used for cross-validation, default is 10.
 #' @param foldid An optional `n`-vector specifying which fold 1 to `nfold` a sample belongs to.
 #' If NULL, this defaults to `sample(rep(seq(nfolds), length.out = nrow(X)))`.
@@ -48,7 +48,7 @@
 cv.balnet <- function(
   X,
   W,
-  type.measure = c("balance.loss", "imbalance.mean", "imbalance.inf"),
+  type.measure = c("balance.loss", "imbalance.mean", "imbalance.max"),
   nfolds = 10,
   foldid = NULL,
   ...
@@ -59,7 +59,7 @@ cv.balnet <- function(
   X.stats <- NULL
   if (type.measure == "balance.loss") {
     get_loss <- get_balance_loss
-  } else if (type.measure %in% c("imbalance.mean", "imbalance.inf")) {
+  } else if (type.measure %in% c("imbalance.mean", "imbalance.max")) {
     get_loss <- get_imbalance
     X.stats <- col_stats(X, dot.args[["sample.weights"]], compute_sd = TRUE)
     X.stats$scale[X.stats$scale <= 0] <- 1
@@ -364,7 +364,7 @@ get_imbalance <- function(object, X.test, W.test, sample.weights, lambda, X.stat
 
     if (type.measure == "imbalance.mean") {
       return(rowMeans(abs(smd)))
-    } else if (type.measure == "imbalance.inf") {
+    } else if (type.measure == "imbalance.max") {
       return(apply(abs(smd), 1, max))
     } else {
       stop("Invalid type.measure norm")
