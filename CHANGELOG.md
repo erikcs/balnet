@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Raise an error if treatment vector `W` has no treated or control. [#63](https://github.com/erikcs/balnet/pull/63)
 - Raise a "not supported yet" error if both `groups` and `penalty.factor` supplied. [#65](https://github.com/erikcs/balnet/pull/65)
 - Minor doc clarification for imbalance interpretation when `standardize = FALSE`. [#67](https://github.com/erikcs/balnet/pull/67)
+- adelie_core: Add missing `#include <atomic>` for latest Debian C++ compiler. [#69](https://github.com/erikcs/balnet/pull/69)
 
 ## [0.0.4] - 2026-08-23
 
