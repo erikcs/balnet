@@ -26,7 +26,6 @@ A commonly used approach for estimating propensity scores in observational studi
 
 A key feature of this approach is that it directly produces *balancing weights*, weights that approximately equalize covariate distributions between treatment arms.
 These weights can be used as plug-in components in inverse probability weighting (IPW) estimators, or combined with outcome models in doubly robust procedures such as AIPW/debiased machine learning.
-
 By targeting covariate balance directly, the fitted propensity models are explicitly tailored to the causal estimand of interest. The example below illustrates these ideas in a simple simulated setting.
 
 ## A toy example
