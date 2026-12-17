@@ -57,7 +57,9 @@ For \code{alpha = 0}, the lambda sequence is constructed using a small positive 
 (similar to \code{glmnet}), since \eqn{\lambda_{max} \to \infty} as \eqn{\alpha \to 0}.}
 
 \item{standardize}{Whether to standardize the input matrix. Should only be \code{FALSE} if \code{X} already has
-zero-mean columns with unit variance. For \code{target = "ATT"}, standardization should be based on the treated group.}
+zero-mean columns with unit variance. For \code{target = "ATT"}, standardization should be based on the treated group.
+If unstandardized \code{X} is supplied, all reported imbalance metrics can
+be interpreted as raw (unstandardized) covariate imbalances.}
 
 \item{tol}{Coordinate descent convergence tolerance. Default is 1e-7.}
 
