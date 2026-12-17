@@ -40,6 +40,8 @@
 #'   (similar to `glmnet`), since \eqn{\lambda_{max} \to \infty} as \eqn{\alpha \to 0}.
 #' @param standardize Whether to standardize the input matrix. Should only be `FALSE` if `X` already has
 #'   zero-mean columns with unit variance. For `target = "ATT"`, standardization should be based on the treated group.
+#'   If unstandardized `X` is supplied, all reported imbalance metrics can
+#'   be interpreted as raw (unstandardized) covariate imbalances.
 #' @param tol Coordinate descent convergence tolerance. Default is 1e-7.
 #' @param maxit Maximum number of coordinate descent iterations. Default is 1e5.
 #' @param verbose Whether to display information during fitting. Default is `FALSE`.
