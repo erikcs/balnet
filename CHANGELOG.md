@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - `cv.balnet`: streamline `imbalance.*` argument names: use `imbalance.mean` and `imbalance.max` as additional opitions. [#56](https://github.com/erikcs/balnet/pull/56), [#65](https://github.com/erikcs/balnet/pull/65)
-- Raise an error of treatment vector `W` has no treated or control. [#63](https://github.com/erikcs/balnet/pull/63)
+- Raise an error if treatment vector `W` has no treated or control. [#63](https://github.com/erikcs/balnet/pull/63)
 - Raise a "not supported yet" error if both `groups` and `penalty.factor` supplied. [#65](https://github.com/erikcs/balnet/pull/65)
 - Minor doc clarification for imbalance interpretation when `standardize = FALSE`. [#67](https://github.com/erikcs/balnet/pull/67)
 
